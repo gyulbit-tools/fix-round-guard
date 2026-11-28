@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Atomic-write leftovers (ledger and state files are written as <name>.<pid>.tmp)
+*.tmp
+
+# Local hook data, if you point FIX_ROUND_GUARD_HOME at the checkout
+ledger.jsonl
+state.json
+state.json.lock
+log.jsonl
+/config.json
+/bundles/
+/reviews/
+
+# OS and editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
