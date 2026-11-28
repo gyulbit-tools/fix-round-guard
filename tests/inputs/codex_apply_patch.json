@@ -1,0 +1,4 @@
+{"_mode": "check", "session_id": "test-session", "turn_id": "00000000-0000-4000-8000-000000000001",
+ "transcript_path": "C:\\codex-home\\sessions\\rollout-example.jsonl",
+ "cwd": "{{REPO}}", "hook_event_name": "PreToolUse", "model": "gpt-example", "permission_mode": "bypassPermissions",
+ "tool_name": "apply_patch", "tool_input": {"command": "{{PATCH}}"}, "tool_use_id": "exec-00000000-0000-4000-8000-000000000002"}
