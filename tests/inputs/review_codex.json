@@ -1,0 +1,2 @@
+{"_mode": "ledger", "session_id": "test-session", "cwd": "{{REPO}}", "hook_event_name": "PreToolUse", "tool_name": "PowerShell",
+ "tool_input": {"command": "$env:CODEX_HOME='C:\\codex-home'; Get-Content -Raw '{{REQ}}' | codex exec --model gpt-6.2-reviewer -c model_reasoning_effort=high --sandbox read-only --skip-git-repo-check --cd '{{REPO}}' -"}}
