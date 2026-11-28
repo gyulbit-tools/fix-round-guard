@@ -1,0 +1,3 @@
+{"_mode": "ledger", "session_id": "test-session", "cwd": "{{REPO}}", "hook_event_name": "PreToolUse", "tool_name": "Agent",
+ "tool_input": {"subagent_type": "deep-reviewer", "model": "opus", "effort": "high", "description": "deep review",
+  "prompt": "Read the request file {{REQ}} and review the target file. Put REVIEW_MAX_SEVERITY= on the last line."}}
