@@ -1,0 +1,2 @@
+{"_mode": "auto", "session_id": "test-session", "cwd": "{{REPO}}", "hook_event_name": "PreToolUse", "tool_name": "MultiEdit",
+ "tool_input": {"file_path": "{{FILE}}", "edits": [{"old_string": "x", "new_string": "y"}]}}
