@@ -1,0 +1,2 @@
+{"_mode": "check", "session_id": "test-session", "cwd": "{{REPO}}", "hook_event_name": "PreToolUse", "tool_name": "Edit",
+ "tool_input": "not an object"}
