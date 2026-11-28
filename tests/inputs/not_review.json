@@ -1,0 +1,2 @@
+{"_mode": "ledger", "session_id": "test-session", "cwd": "{{REPO}}", "hook_event_name": "PreToolUse", "tool_name": "PowerShell",
+ "tool_input": {"command": "Get-Content '{{FILE}}'; Get-Content '{{REQ}}'"}}
