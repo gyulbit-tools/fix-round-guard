@@ -1,0 +1,2 @@
+{"_mode": "ledger", "session_id": "test-session", "cwd": "{{REPO}}", "hook_event_name": "PreToolUse", "tool_name": "Bash",
+ "tool_input": {"command": "pwsh -File C:/tools/run-review.ps1 -Files '{{MIXED}}' -Requirements '{{REQ}}' -Effort high"}}
